@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/
+outputs/
+/results/
+runs/
+
+# Local review and study artifacts
+/blind_review*.csv
+/to_learn.docx
+~$*
+*.log
